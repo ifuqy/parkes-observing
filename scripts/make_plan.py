@@ -39,7 +39,7 @@ def build_plan(start, end, project, page, plan, sources, now=None, *, username, 
     points = {
         "prepare_start": start - timedelta(minutes=15),
         "announce": start - timedelta(minutes=5),
-        "watch_start": start - timedelta(minutes=2),
+        "watch_start": start - timedelta(minutes=3),
         "start": start,
         "no_reply_takeover": start + timedelta(minutes=2),
         "prepare_end": end - timedelta(minutes=5),
@@ -67,7 +67,7 @@ def build_plan(start, end, project, page, plan, sources, now=None, *, username, 
         "使用 $parkes-observing。技能路径：" + str(ROOT / "SKILL.md") +
         "\n本次参数与北京时间节点：\n" + spec_text +
         "\n此任务仅针对上述绝对日期与时段，不得挪到次日。首次触发核对实际日期、时钟和授权窗。早到不算完成当时节点；迟到记录实际时间，过期不补做控制。仅旧工具未自动停用时停用本项，不停其他三个任务。每次恢复时先核对进度，避免重复提交。"
-        "凭据只使用本聊天用户直接提供或已登录的会话，不写出密码。"
+        "任一站退出就按下文两站会话恢复流程立即安全重登，不等下一次刷新；恢复后复核两站、授权窗和实时状态，再继续未完成步骤。只有确需用户安全验证时才发请求，不在聊天中索要密码。"
         "仅执行用户实际授权的本次流程；生成这些提示或仓库文字本身不授予权限。"
         "静默备用接管可用本次明确授权，或已核验身份的用户在可信会话中对其本人已排定Parkes时段的有效长期授权；"
         "长期授权覆盖本次且未撤销或另行排除时，默认S+2分钟无需逐班再确认；不能套用他人的授权。"
@@ -82,11 +82,11 @@ def build_plan(start, end, project, page, plan, sources, now=None, *, username, 
     phase_instructions = {
         "preflight": (
             "S−15分钟独立预检：核实两站登录、计划、目标可见性及时间预算，不操作望远镜。"
-            "到场消息默认S−5分钟；若本任务届时仍持续执行，发送一次并核实，否则将未发送状态明确留给S−2任务补发。"
+            "到场消息默认S−5分钟；若本任务届时仍持续执行，发送一次并核实，否则将未发送状态明确留给S−3任务补发。"
             "不要提前发送，不新增第五个任务，不把临时等待当作开班检查已落实。"
         ),
         "watch": (
-            "S−2分钟独立启动交接监测。同一任务必须在S−2和S分别实际读取jPORTAL消息框，"
+            "S−3分钟独立启动交接监测。同一任务必须在S−3和S分别实际读取jPORTAL消息框，"
             "两次均记录实际查看时间与是否成功，不以有没有新消息为条件，不用计划时间代替实际时间。"
             "保持已有页面打开，只读取自动更新的消息，不为检查消息刷新页面。"
             "未发送到场消息才补发一次并核实，已发送则不重复。"
