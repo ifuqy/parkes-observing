@@ -35,6 +35,8 @@ S 为排定开班时间，E 为结束时间。按[可复用执行清单](referen
 
 ## 执行与速度
 
+**暂停例行刷新：** 从预检节点起，不刷新 jPORTAL 或 GARIWANG，直到本次计划已提交且 GARIWANG 证实首个预定源实际开始采集。排班开班、入队、点击 Start、转向和配置均不算开始采集。保活任务须跳过此期间的刷新；确认掉线仍立即安全重登。详见[刷新保护窗口](references/workflow.md#刷新保护窗口)。
+
 运行时结合[可复用执行清单](references/checklist.md)与[执行流程](references/workflow.md)，定位困难参考[界面位置](references/ui-map.md)。遵守当前工具的观察、焦点、输入与权限规则。浏览器恢复耗时应前置准备，不推迟硬性Abort；超出本次授权操作窗不补做控制。
 
 优先复用已运行的本次观测：工作人员已代启同项目且当前/后续队列包含所需源时，回复Thanks!，确认OIC为{OIC_DISPLAY_NAME}（{USERNAME}），否则接管OIC；保留现有队列，不因有额外源而Abort、删源、重排或重复Schedule/Start。只有尚未启动时，按用户顺序单选一个源→Schedule→下一源，全部加入后才点一次Start。恢复中断先看当前队列。
