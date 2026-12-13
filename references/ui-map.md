@@ -40,6 +40,7 @@
 - 输入账号并Tab后曾报no monitor found for window，但输入实际已完成。重新取得当前返回的窗口对象、截图观察一次；确认账号和密码焦点后再继续，不重输账号或把密码打进错误位置。恢复仍失败立即报告。
 - Current Alerts关闭即可，但不清除故障或绕过保护。常规登录准备不需要反复检查所有设备面板。
 - 遇工作人员Starting up同项目且已有所需后续目标，回复Thanks!、检查门户OIC并接管至{OIC_DISPLAY_NAME}，保留既有队列。额外源不是重新加载/调度的理由。
+- 接管公告后，先在 jPORTAL → Observing 核对 `OBSERVER IN CHARGE`；尚非本人且符合接管条件时，用 OIC → Register 注册并验证生效，再用 GARIWANG 的 Abort、Schedule 或 Start。按钮可点不代表有控制权。
 - 截止前将Observing保持前台，当前目标、ID及Abort同屏；OIC证据在准备阶段取得，不到截止点才翻页找。当前Alias精确匹配用户目标是本次停止授权依据；平台审批仍独立生效。
 
 ## 收尾入口
