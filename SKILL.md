@@ -39,7 +39,7 @@ S 为排定开班时间，E 为结束时间。按[可复用执行清单](referen
 
 运行时结合[可复用执行清单](references/checklist.md)与[执行流程](references/workflow.md)，定位困难参考[界面位置](references/ui-map.md)。遵守当前工具的观察、焦点、输入与权限规则。浏览器恢复耗时应前置准备，不推迟硬性Abort；超出本次授权操作窗不补做控制。
 
-优先复用已运行的本次观测：工作人员已代启同项目且当前/后续队列包含所需源时，回复Thanks!，确认OIC为{OIC_DISPLAY_NAME}（{USERNAME}），否则接管OIC；保留现有队列，不因有额外源而Abort、删源、重排或重复Schedule/Start。只有尚未启动时，按用户顺序单选一个源→Schedule→下一源，全部加入后才点一次Start。恢复中断先看当前队列。
+优先复用已运行的本次观测：工作人员已代启同项目且当前/后续队列包含所需源时，回复Thanks!，确认OIC为{OIC_DISPLAY_NAME}（{USERNAME}），否则接管OIC；保留现有队列，不因有额外源而Abort、删源、重排或重复Schedule/Start。只有尚未启动时，先按[共通启动步骤](references/workflow.md#接管核实后的共通启动步骤)检查 Executive。仅在交接与本人 OIC 已核实、无活动 Block 且队列为空、无保护或归属冲突时，按日志需要在 Schedule 前点一次 Start 恢复，确认 `Started Executive.` 后再按顺序提交。提交后一次核对本班活动 Block 和待处理源；已运行不重复 Start。
 
 已核实有权放行的当班人员针对本时段明确说“Please feel free to take over”时，走[明确放行分支](references/workflow.md)：不再向其重复确认，不等S+2，也不等S才开始核查。立即只读核实实时项目、控制权/归属及保护；不把提前核查视为提前取得控制权或开机的权限。上一观测未停时，仅在用户授权明确覆盖此分支且台站已明确释放控制、无冲突/保护阻止时，先公告，确认本人已注册为 OIC 并取得控制权后才 Abort；尚非本人 OIC 时须先注册并核实。确认实际停止和队列后才 Schedule/Start。静默备用接管同样适用此门槛。含糊回复、等待要求或矛盾现场及时求助，不当作静默。
 
